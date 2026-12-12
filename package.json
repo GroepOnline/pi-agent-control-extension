@@ -89,13 +89,13 @@
     "@types/node": "^25.9.1",
     "@types/react": "^19.2.15",
     "@types/ws": "^8.18.1",
-    "@vitest/coverage-v8": "^5.0.0",
+    "@vitest/coverage-v8": "^5.0.5",
     "husky": "^9.1.7",
     "ink-testing-library": "^4.0.0",
     "lint-staged": "^17.6.1",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.0"
+    "vitest": "^5.0.5"
   },
   "dependencies": {
     "ink": "^7.0.4",
@@ -114,6 +114,9 @@
     },
     "@remotion/studio-server": {
       "zod": "4.6.6"
+    },
+    "@earendil-works/pi-coding-agent": {
+      "minimatch": "11.0.12"
     }
   },
   "author": "GroepOnline",
