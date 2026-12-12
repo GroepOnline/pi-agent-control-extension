@@ -5,6 +5,8 @@ Older v4/v5 history lives in `CHANGELOG-v5.md` (and `CHANGELOG-v4.md` where pres
 
 ## [Unreleased]
 
+## [5.21.0] - 2026-12-12
+
 ## [5.20.0] - 2026-12-08
 
 ## [5.19.0] - 2026-12-03
