@@ -8,15 +8,15 @@
     "still": "npx remotion still"
   },
   "dependencies": {
-    "@remotion/bundler": "4.0.549",
-    "@remotion/cli": "4.0.549",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
     "@remotion/fonts": "4.0.549",
     "@remotion/google-fonts": "4.0.549",
     "@remotion/layout-utils": "4.0.549",
     "@remotion/light-leaks": "4.0.549",
     "@remotion/media": "4.0.549",
     "@remotion/renderer": "4.0.549",
-    "@remotion/tailwind": "4.0.549",
+    "@remotion/tailwind": "4.0.551",
     "@remotion/transitions": "4.0.549",
     "prism-react-renderer": "^2.4.1",
     "react": "^19",
