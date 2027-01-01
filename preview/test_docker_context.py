@@ -55,11 +55,11 @@ def expected_rules(manifest, root):
         parents.update(p.as_posix() for p in Path(path).parents if p != Path("."))
     rules = ["**"]
     for path in sorted(files | parents):
-        rules.append("!" + path)
+        rules.append(f"!{path}")
         if path in directories:
-            rules.append("!" + path + "/**")
+            rules.append(f"!{path}/**")
         elif path in parents:
-            rules.append(path + "/**")
+            rules.append(f"{path}/**")
     return rules + negatives + LOCAL_DENY
 
 
@@ -94,7 +94,7 @@ class PreviewContextTests(unittest.TestCase):
         for line in ("!scripts/prepare-hooks.mjs", "!apps/remotion/package.json"):
             with self.subTest(line=line), self.assertRaises(ValueError):
                 context_contract(self.manifest, self.dockerfile,
-                                 self.ignore.replace(line + "\n", ""), ROOT)
+                                 self.ignore.replace(f"{line}\n", ""), ROOT)
 
     def test_rejects_parent_reopen_without_deny(self):
         with self.assertRaises(ValueError):
